@@ -36,9 +36,9 @@ Use **Backup my data** at the bottom of the page to save everything to a file, a
 
 ## Disclaimer
 
-Unofficial fan tool. Not affiliated with, endorsed by or sponsored by Arrowhead Game Studios or Sony Interactive Entertainment. Helldivers 2, its logo and all related names belong to their respective owners.
+Unofficial tool. Not affiliated with, endorsed by or sponsored by Arrowhead Game Studios or Sony Interactive Entertainment. Helldivers 2, its logo and all related names belong to their respective owners.
 
-Item icons, images and stats come from the community wiki at [helldivers.wiki.gg](https://helldivers.wiki.gg), licensed under [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/).
+Item icons, images and stats come from the community wiki at [helldivers.wiki.gg](https://helldivers.wiki.gg), licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 Made by **GiggMaster**. For Liberty. For Democracy. For Super Earth.
 
@@ -78,8 +78,16 @@ Use **Backup dos meus dados** no rodapé para salvar tudo num arquivo, e **Resta
 
 ## Aviso
 
-Ferramenta de fã não oficial. Sem vínculo, endosso ou patrocínio da Arrowhead Game Studios ou da Sony Interactive Entertainment. Helldivers 2, o seu logo e todos os nomes relacionados pertencem aos seus donos.
+Ferramenta não oficial. Sem vínculo, endosso ou patrocínio da Arrowhead Game Studios ou da Sony Interactive Entertainment. Helldivers 2, o seu logo e todos os nomes relacionados pertencem aos seus donos.
 
-Ícones, imagens e atributos dos itens vêm da wiki da comunidade em [helldivers.wiki.gg](https://helldivers.wiki.gg), sob licença [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/).
+Ícones, imagens e atributos dos itens vêm da wiki da comunidade em [helldivers.wiki.gg](https://helldivers.wiki.gg), sob licença [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 Feito por **GiggMaster**. Pela Liberdade. Pela Democracia. Pela Superterra.
+
+## License and credits
+
+HD2 Planner © 2026 GiggMaster. The site's own code, design and original text are under the [MIT License](LICENSE): reuse is fine as long as the copyright notice and credit stay. Game content, wiki content, community data and fonts belong to their owners; see [NOTICE.md](NOTICE.md).
+
+## Licença e créditos
+
+HD2 Planner © 2026 GiggMaster. O código, o design e os textos originais do site estão sob a [Licença MIT](LICENSE): pode reutilizar desde que o aviso de copyright e o crédito sejam mantidos. Conteúdo do jogo, da wiki, dados da comunidade e fontes pertencem aos seus donos; veja [NOTICE.md](NOTICE.md).
