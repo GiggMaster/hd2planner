@@ -12,20 +12,26 @@
 
 ## What it does
 
-- **Assets**: mark every Warbond and Superstore item you already own, and the Warbonds you plan to buy.
+- **Warbonds & Superstore**: mark every Warbond and Superstore item you already own, and the Warbonds you plan to buy. The **Value report** ranks each Warbond by Medals per good item.
 - **Battle Plan**: your unlock order, ranking each item by how good it is on your chosen front against the Medals it takes to reach it.
 - **Tier List**: ratings per front (Automatons, Terminids, Illuminate). Start from the defaults and make them your own.
 - **Loadouts**: named builds per front and armor weight, with a smart editor, best-pick suggestions and warnings for clashes like two backpacks.
+- **Destroyer**: ship stratagems by department and ship modules, with their costs.
+- **Stratagem Hero**: practice stratagem codes on your keyboard. The **Daily** challenge gives everyone the same 10 codes; post your Service Record or score card and let your squad verify it.
+- **Major Order**: the live Major Order with an outlook, the busiest fronts and forecast charts (after you acknowledge the welcome banner).
 - **Item details**: hover any item to see its picture, type, stats, stratagem code and armor passive or booster bonus.
 - **English and Portuguese (BR)**: switch at any time from the top right.
 
 ## Share with your squad
 
-Export your tier list or loadouts and send the file to anyone. When someone imports it, they get a side-by-side comparison with their own and can accept single changes, accept everything, or replace theirs completely. Nothing changes until they choose.
+**Loadouts:** press **Share** on any loadout to get a certificate, a fixed-size block of text you can post anywhere, plus an image of the loadout. Your squad pastes the certificate in **Loadouts > Import** and the loadout is added.
+
+**Tier list:** export it and send the file to anyone. When someone imports it, they get a side-by-side comparison with their own and can accept single changes, accept everything, or replace theirs completely. Nothing changes until they choose.
 
 ## Your data
 
-Everything is saved in your own browser. Nothing is sent to a server, and there is no account or login.
+Everything you enter is saved in your own browser. None of it is sent anywhere, and there is no account or login.
+The Major Order panel reads public war data from two community services, [api.helldivers2.dev](https://api.helldivers2.dev) and [helldiverstrainingmanual.com](https://helldiverstrainingmanual.com). It only downloads; it starts after you press Acknowledge on the welcome banner.
 Use **Backup my data** at the bottom of the page to save everything to a file, and **Restore my data** to move it to another PC or browser.
 
 ## Disclaimer
@@ -48,20 +54,26 @@ Made by **GiggMaster**. For Liberty. For Democracy. For Super Earth.
 
 ## O que ele faz
 
-- **Assets**: marque todo item de Bônus de Guerra e da Superloja que você já tem, e os Bônus de Guerra que pretende comprar.
+- **Bônus de Guerra e Superloja**: marque todo item de Bônus de Guerra e da Superloja que você já tem, e os Bônus de Guerra que pretende comprar. O **Relatório de valor** ordena cada Bônus de Guerra por Medals por item bom.
 - **Plano de Batalha**: sua ordem de desbloqueio, com cada item ordenado pela qualidade no front escolhido e pelas Medals necessárias para chegar nele.
 - **Tier List**: avaliações por front (Autômatos, Terminídios, Illuminate). Comece pelo padrão e deixe do seu jeito.
 - **Loadouts**: builds com nome por front e peso de armadura, com editor inteligente, sugestões de melhor escolha e alertas de conflito, como duas mochilas.
+- **Destroyer**: Estratagemas da nave por departamento e módulos da nave, com os custos.
+- **Stratagem Hero**: treine os códigos dos Estratagemas no teclado. O desafio **Diário** dá os mesmos 10 códigos para todo mundo; poste o seu Service Record ou o card de pontuação e deixe o esquadrão verificar.
+- **Major Order**: a Major Order ao vivo com previsão, os fronts mais movimentados e gráficos (depois de confirmar o aviso de boas-vindas).
 - **Detalhes dos itens**: passe o mouse sobre um item para ver imagem, tipo, atributos, código do Estratagema e o bônus da armadura ou do booster.
 - **Inglês e Português (BR)**: troque quando quiser no canto superior direito.
 
 ## Compartilhe com o esquadrão
 
-Exporte sua tier list ou seus loadouts e mande o arquivo para quem quiser. Quem importar vê uma comparação lado a lado com os próprios dados e pode aceitar mudanças individuais, aceitar tudo ou substituir tudo. Nada muda até a pessoa escolher.
+**Loadouts:** aperte **Compartilhar** em qualquer loadout para gerar um certificado, um bloco de texto de tamanho fixo que dá para postar em qualquer lugar, além de uma imagem do loadout. O esquadrão cola o certificado em **Loadouts > Importar** e o loadout é adicionado.
+
+**Tier list:** exporte e mande o arquivo para quem quiser. Quem importar vê uma comparação lado a lado com os próprios dados e pode aceitar mudanças individuais, aceitar tudo ou substituir tudo. Nada muda até a pessoa escolher.
 
 ## Seus dados
 
-Tudo fica salvo no seu próprio navegador. Nada é enviado para servidor, e não existe conta nem login.
+Tudo o que você informa fica salvo no seu próprio navegador. Nada disso é enviado para lugar nenhum, e não existe conta nem login.
+O painel da Major Order lê dados públicos da guerra em dois serviços da comunidade, [api.helldivers2.dev](https://api.helldivers2.dev) e [helldiverstrainingmanual.com](https://helldiverstrainingmanual.com). Ele só baixa dados, e só começa depois que você aperta Ciente no aviso de boas-vindas.
 Use **Backup dos meus dados** no rodapé para salvar tudo num arquivo, e **Restaurar meus dados** para levar para outro PC ou navegador.
 
 ## Aviso
