@@ -21,9 +21,9 @@ Item icons, item images, stats and bonus descriptions come from the community
 Helldivers Wiki (https://helldivers.wiki.gg), whose content is available under
 Creative Commons Attribution-NonCommercial-ShareAlike 4.0
 (https://creativecommons.org/licenses/by-nc-sa/4.0/). The content itself is not
-altered: pictures are only resized, and stats and bonus texts are shown as the
+altered: pictures are only resized or cropped, and stats and bonus texts are shown as the
 wiki gives them (translated in the Portuguese version). Small copies of item
-pictures are embedded in `index.html` for the loadout image; they remain under
+pictures are stored in `images.js` and stats and texts in `data.js`; they remain under
 that licence and under the rights of the game's owners.
 
 ## Live war data
