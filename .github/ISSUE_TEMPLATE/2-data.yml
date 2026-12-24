@@ -1,0 +1,21 @@
+name: Wrong or missing item data / Dado errado ou faltando
+description: Wrong cost, stat, name, picture or Warbond page / Custo, atributo, nome, imagem ou página de Warbond errados
+labels: [data]
+body:
+  - type: input
+    id: item
+    attributes:
+      label: Item or Warbond / Item ou Warbond
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: What is wrong, and what should it be? / O que está errado e qual é o certo?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source / Fonte
+      description: Wiki link or in-game screenshot, if you have one. / Link da wiki ou imagem do jogo, se tiver.

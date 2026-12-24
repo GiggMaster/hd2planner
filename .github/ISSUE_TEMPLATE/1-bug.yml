@@ -1,0 +1,21 @@
+name: Bug / Erro
+description: Something in the planner does not work / Algo no planner não funciona
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / O que aconteceu?
+      description: What you did, what you expected, and what you got. Screenshots help. / O que você fez, o que esperava e o que apareceu. Imagens ajudam.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Which tab? / Qual aba?
+      placeholder: Battle Plan, Loadouts, Tier List...
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device / Navegador e aparelho
+      placeholder: Chrome, Windows 11
